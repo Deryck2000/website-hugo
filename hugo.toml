@@ -16,12 +16,12 @@ pygmentsUseClasses = true
   [menu]
     [[menu.main]]
       identifier = "CREDITS"
-      name = "/CREDITS"
+      name = "CREDITS"
       title = "CREDITS"
       url = "/CREDITS/"
 
 [permalinks]
-  posts = "/:title/"
+  posts = "/posts/:title/"
 
 [markup.goldmark.renderer]
   # Allow HTML in Markdown
