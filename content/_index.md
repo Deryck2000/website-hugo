@@ -7,7 +7,8 @@ HALLCUIE | he/any | artist ig
 [/banner.webp](/banner.webp) or [.png](/banner.png) | [/banner2.gif](/banner2.gif) | [/banner_88x31.gif](/banner_88x31.gif)
 
 ## LINKS  
-FEDIVERSE [@hallcuie@mk-juice.dev](https://mk-juice.dev/@hallcuie), [OTHER...](https://notestock.osa-p.net/@Deryck@misskey.art/profile)  
+FEDIVERSE :  [@hallcuie@mk-juice.dev](https://mk-juice.dev/@hallcuie), [OTHER...](https://notestock.osa-p.net/@Deryck@misskey.art/profile)  
+MATRIX : `@hallcuie:matrix.deryck2000.jp.eu.org` , `@hallcuie:matrix.c30.jp` , `@hallcuie:matrix.org`  
 [RBLX](https://www.roblox.com/users/2688455715/profile) | [DISCORD](https://discord.com/users/1000530618507083858) | [TWTTR](https://x.com/hallcuie) | [LAST.FM](https://www.last.fm/user/Dormitiser)  
 
 ## ★★★
