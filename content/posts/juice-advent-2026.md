@@ -1,5 +1,5 @@
 +++
-date = '2026-12-17T18:50:37+09:00'
+date = '2026-12-26T19:58:37+09:00'
 draft = false
 title = 'Matrixとかいうやつを使ってみようの回（前編）'
 url = '/posts/juice-advent-2026-try-matrix-1/'
